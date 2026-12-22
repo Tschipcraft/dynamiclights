@@ -1,5 +1,5 @@
 {
-  "//comment": "This predicate returns true if the entity should emit light level 9 and is outside water",
+  "//comment": "This predicate returns true if the entity should emit light level 9 and is inside water",
   "condition": "minecraft:all_of",
   "terms": [
     {
