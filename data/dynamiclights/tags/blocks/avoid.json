@@ -1,5 +1,14 @@
 {
-  "//comment": "Blocks to avoid triggering block updates near them",
+  "//comment": "Blocks to avoid triggering block updates or blocking growth near them",
+  "//references": [
+    "MC-221603: Light blocks block blocks pushed by pistons",
+    "#10, #12, #15, #51: Issues with redstone",
+    "MC-265369: Note Block will not play if a Light Block is on top",
+    "MC-221750: Light blocks can be replaced by pistons but not other things in the world; following subissues:",
+    "MC-221750/MC-222761: -> budding_amethyst, pointed_dripstone, sugar_cane, cactus, bamboo_sapling, kelp, big_dripleaf, vines with separate IDs, chorus_flower, #saplings",
+    "bamboo itself is left out, since every segment counts and lights would rarely fit in bamboo jungles",
+    "MC-221750/MC-237221: -> pumpkin and melon stems"
+  ],
   "replace": false,
   "values": [
     "minecraft:piston",
@@ -25,6 +34,22 @@
     "minecraft:command_block",
     "minecraft:chain_command_block",
     "minecraft:repeating_command_block",
-    "#dynamiclights:affected_by_gravity"
+    "#dynamiclights:affected_by_gravity",
+    "minecraft:note_block",
+    "minecraft:budding_amethyst",
+    "minecraft:sugar_cane",
+    "minecraft:cactus",
+    "minecraft:bamboo_sapling",
+    "minecraft:kelp",
+    "minecraft:big_dripleaf",
+    "minecraft:cave_vines",
+    "minecraft:weeping_vines",
+    "minecraft:twisting_vines",
+    "minecraft:pointed_dripstone",
+    "minecraft:chorus_flower",
+    {"id": "#minecraft:saplings", "required": false},
+    "minecraft:pumpkin_stem",
+    "minecraft:melon_stem",
+    {"id": "minecraft:pitcher_crop", "required": false}
   ]
 }

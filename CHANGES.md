@@ -1,4 +1,6 @@
 - Fixed unlit campfire items emitting light level 15
 - Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2
 - Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`
+- Fixed dynamic lights stopping trees from growing in Minecraft 1.20 and above (closes [#90](https://github.com/Tschipcraft/dynamiclights/issues/90))
+- Fixed dynamic lights stopping many plants, pointed dripstone and amethyst buds from growing, and note blocks from playing
 - Added Russian language support (Thanks @itsrec0very, [#111](https://github.com/Tschipcraft/dynamiclights/pull/111))
