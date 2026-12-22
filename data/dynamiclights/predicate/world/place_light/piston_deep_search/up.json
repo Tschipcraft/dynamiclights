@@ -1,29 +1,20 @@
-[
-  {
-    "//comment": "This predicate returns false if the current position may be affected by a piston in the up direction",
-    "condition": "minecraft:inverted",
-    "term": {
+{
+  "//comment": "This predicate returns true if the current position may be affected by a piston in the up direction",
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
       "condition": "minecraft:reference",
       "name": "dynamiclights:world/place_light/piston_deep_search/up/2"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
+    },
+    {
       "condition": "minecraft:reference",
       "name": "dynamiclights:world/place_light/piston_deep_search/up/3"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
+    },
+    {
       "condition": "minecraft:reference",
       "name": "dynamiclights:world/place_light/piston_deep_search/up/extend"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
+    },
+    {
       "condition": "minecraft:location_check",
       "offsetX": -1,
       "offsetZ": 1,
@@ -32,11 +23,8 @@
           "blocks": "#dynamiclights:extends_piston"
         }
       }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
+    },
+    {
       "condition": "minecraft:location_check",
       "offsetX": -1,
       "offsetZ": -1,
@@ -46,5 +34,5 @@
         }
       }
     }
-  }
-]
+  ]
+}

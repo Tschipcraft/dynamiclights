@@ -1,54 +1,55 @@
-[
-  {
-    "//comment": "This predicate returns true, if the item in the mainhand should light up",
-    "condition": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-      "equipment": {
-        "mainhand": {
-          "items": "#dynamiclights:light_level/15",
-          "count": {
-            "min": 1
-          }
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/water_check/mainhand/water_immersion_extinguish"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/water_check/mainhand/water_immersion_illuminate"
-    }
-  },
-  {
-    "//comment": "This part ensures that the campfire item is lit. (Compatibility for The Creeper's Code)",
-    "condition": "minecraft:inverted",
-    "term": {
+{
+  "//comment": "This predicate returns true, if the item in the mainhand should light up",
+  "condition": "minecraft:all_of",
+  "terms": [
+    {
       "condition": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
         "equipment": {
           "mainhand": {
-            "items": [
-              "minecraft:campfire",
-              "minecraft:soul_campfire"
-            ],
-            "components": {
-              "minecraft:block_state": {
-                "lit": "false"
-              }
+            "items": "#dynamiclights:light_level/15",
+            "count": {
+              "min": 1
             }
           }
         }
       }
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:any_of",
+        "terms": [
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:entity/water_check/mainhand/water_immersion_extinguish"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:entity/water_check/mainhand/water_immersion_illuminate"
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:campfire",
+                    "minecraft:soul_campfire"
+                  ],
+                  "components": {
+                    "minecraft:block_state": {
+                      "lit": "false"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
     }
-  }
-]
+  ]
+}

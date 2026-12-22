@@ -1,132 +1,136 @@
-[
-  {
-    "//comment": "This predicate returns true if the tested location including its surroundings is safe to place a light source",
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/pos_blocked"
-    }
-  },
-  {
-    "//comment": "Don't block off water above (#106)",
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetY": 1,
-      "predicate": {
-        "fluid": {
-          "fluids": "#minecraft:water"
+{
+  "//comment": "This predicate returns true if the tested location including its surroundings is safe to place a light source",
+  "condition": "minecraft:all_of",
+  "terms": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#dynamiclights:air"
+            }
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "//comment": "Specifying water here prevents replacing any waterlogged blocks that are not purely water",
+              "blocks": "minecraft:water"
+            },
+            "fluid": {
+              "//comment": "Specifying water here prevents replacing flowing_water blocks with water source blocks",
+              "fluids": "minecraft:water"
+            }
+          }
         }
+      ]
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:any_of",
+        "terms": [
+          {
+            "condition": "minecraft:location_check",
+            "offsetY": 1,
+            "predicate": {
+              "fluid": {
+                "fluids": "#minecraft:water"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetY": 1,
+            "predicate": {
+              "fluid": {
+                "fluids": "#minecraft:lava"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetY": 1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetY": -1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetX": 1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetX": -1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetZ": 1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "offsetZ": -1,
+            "predicate": {
+              "block": {
+                "blocks": "#dynamiclights:avoid"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/north"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/south"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/west"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/east"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/up"
+          },
+          {
+            "condition": "minecraft:reference",
+            "name": "dynamiclights:world/place_light/piston_deep_search/down"
+          }
+        ]
       }
     }
-  },
-  {
-    "//comment": "Don't block off lava above",
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetY": 1,
-      "predicate": {
-        "fluid": {
-          "fluids": "#minecraft:lava"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetY": 1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetY": -1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetX": 1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetX": -1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetZ": 1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
-      "offsetZ": -1,
-      "predicate": {
-        "block": {
-          "blocks": "#dynamiclights:avoid"
-        }
-      }
-    }
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/north"
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/south"
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/west"
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/east"
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/up"
-  },
-  {
-    "condition": "minecraft:reference",
-    "name": "dynamiclights:world/place_light/piston_deep_search/down"
-  }
-]
+  ]
+}
