@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true, if the tested entity is holding or wearing any amethyst trimmed items and this feature is enabled",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:value_check",
+      "type": "minecraft:int_value_check",
       "value": {
         "type": "minecraft:score",
         "target": {
@@ -12,14 +12,11 @@
         },
         "score": "ts.dl.settings"
       },
-      "range": {
+      "test": {
         "min": 1,
         "max": 2
       }
     },
-    {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/additional_item_tests/amethyst_trimmed_items"
-    }
+    "dynamiclights:entity/additional_item_tests/amethyst_trimmed_items"
   ]
 }

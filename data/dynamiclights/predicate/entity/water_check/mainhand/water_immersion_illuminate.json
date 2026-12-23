@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true if the item in the mainhand should not light up, because the entity is outside water.",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:entity_properties",
+      "type": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
         "equipment": {
@@ -17,7 +17,7 @@
       }
     },
     {
-      "condition": "minecraft:entity_scores",
+      "type": "minecraft:entity_scores",
       "entity": "this",
       "scores": {
         "ts.dl.in_water": 0

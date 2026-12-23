@@ -1,5 +1,6 @@
 - **Added support for Minecraft 26.3.x** 🌲
   - Bumped pack format and protocol version
+  - Migrated predicates and advancements to the new format
 - Fixed unlit campfire items emitting light level 15
 - Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2
 - Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`

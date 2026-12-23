@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true, if the tested entity is holding a with riptide enchanted trident underwater and this feature is enabled",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:value_check",
+      "type": "minecraft:int_value_check",
       "value": {
         "type": "minecraft:score",
         "target": {
@@ -12,21 +12,18 @@
         },
         "score": "ts.dl.settings"
       },
-      "range": {
+      "test": {
         "min": 1,
         "max": 2
       }
     },
     {
-      "condition": "minecraft:entity_scores",
+      "type": "minecraft:entity_scores",
       "entity": "this",
       "scores": {
         "ts.dl.in_water": 1
       }
     },
-    {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/additional_item_tests/riptide_trident"
-    }
+    "dynamiclights:entity/additional_item_tests/riptide_trident"
   ]
 }

@@ -34,6 +34,12 @@
         "directory": "overlay_disable_trim"
       },
       {
+        "formats": [45,118],
+        "min_format": 45,
+        "max_format": 118,
+        "directory": "overlay_pre_119"
+      },
+      {
         "formats": [45,61],
         "min_format": 45,
         "max_format": 61,

@@ -1,21 +1,12 @@
 {
   "//comment": "This predicate returns true if the current position may be affected by a piston in the south direction",
-  "condition": "minecraft:any_of",
+  "type": "minecraft:any_of",
   "terms": [
+    "dynamiclights:world/place_light/piston_deep_search/south/2",
+    "dynamiclights:world/place_light/piston_deep_search/south/3",
+    "dynamiclights:world/place_light/piston_deep_search/south/extend",
     {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/south/2"
-    },
-    {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/south/3"
-    },
-    {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/south/extend"
-    },
-    {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetZ": 1,
       "offsetY": 1,
       "predicate": {
@@ -25,7 +16,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetZ": 1,
       "offsetY": -1,
       "predicate": {

@@ -1,12 +1,12 @@
 {
   "//comment": "This predicate returns true if the tested location including its surroundings is safe to place a light source",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:any_of",
+      "type": "minecraft:any_of",
       "terms": [
         {
-          "condition": "minecraft:location_check",
+          "type": "minecraft:location_check",
           "predicate": {
             "block": {
               "blocks": "#dynamiclights:air"
@@ -14,7 +14,7 @@
           }
         },
         {
-          "condition": "minecraft:location_check",
+          "type": "minecraft:location_check",
           "predicate": {
             "block": {
               "//comment": "Specifying water here prevents replacing any waterlogged blocks that are not purely water",
@@ -29,12 +29,12 @@
       ]
     },
     {
-      "condition": "minecraft:inverted",
+      "type": "minecraft:inverted",
       "term": {
-        "condition": "minecraft:any_of",
+        "type": "minecraft:any_of",
         "terms": [
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetY": 1,
             "predicate": {
               "fluid": {
@@ -43,7 +43,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetY": 1,
             "predicate": {
               "fluid": {
@@ -52,7 +52,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetY": 1,
             "predicate": {
               "block": {
@@ -61,7 +61,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetY": -1,
             "predicate": {
               "block": {
@@ -70,7 +70,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetX": 1,
             "predicate": {
               "block": {
@@ -79,7 +79,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetX": -1,
             "predicate": {
               "block": {
@@ -88,7 +88,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetZ": 1,
             "predicate": {
               "block": {
@@ -97,7 +97,7 @@
             }
           },
           {
-            "condition": "minecraft:location_check",
+            "type": "minecraft:location_check",
             "offsetZ": -1,
             "predicate": {
               "block": {
@@ -105,30 +105,12 @@
               }
             }
           },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/north"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/south"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/west"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/east"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/up"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "dynamiclights:world/place_light/piston_deep_search/down"
-          }
+          "dynamiclights:world/place_light/piston_deep_search/north",
+          "dynamiclights:world/place_light/piston_deep_search/south",
+          "dynamiclights:world/place_light/piston_deep_search/west",
+          "dynamiclights:world/place_light/piston_deep_search/east",
+          "dynamiclights:world/place_light/piston_deep_search/up",
+          "dynamiclights:world/place_light/piston_deep_search/down"
         ]
       }
     }

@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true, if the tested entity is holding or wearing any items enchanted with fire aspect",
-  "condition": "minecraft:any_of",
+  "type": "minecraft:any_of",
   "terms": [
     {
-      "condition": "minecraft:entity_properties",
+      "type": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
         "slots": {
@@ -26,7 +26,7 @@
       }
     },
     {
-      "condition": "minecraft:entity_properties",
+      "type": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
         "slots": {
@@ -49,7 +49,7 @@
       }
     },
     {
-      "condition": "minecraft:entity_properties",
+      "type": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
         "entity_type": "#dynamiclights:single_slot_entities",
@@ -73,7 +73,7 @@
       }
     },
     {
-      "condition": "minecraft:entity_scores",
+      "type": "minecraft:entity_scores",
       "entity": "this",
       "scores": {
         "ts.dl.i.is_firea": 1

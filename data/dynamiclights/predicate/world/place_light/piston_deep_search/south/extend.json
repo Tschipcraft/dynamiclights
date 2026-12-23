@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true if a slime or honey block 2 blocks south is in direct pushing range of the current position",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetZ": 2,
       "predicate": {
         "block": {
@@ -12,9 +12,9 @@
       }
     },
     {
-      "condition": "minecraft:inverted",
+      "type": "minecraft:inverted",
       "term": {
-        "condition": "minecraft:location_check",
+        "type": "minecraft:location_check",
         "offsetZ": 1,
         "predicate": {
           "block": {

@@ -1,0 +1,60 @@
+{
+  "//comment": "This predicate returns true if the tested entity should emit light level 9",
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/light_level/9/mainhand"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/light_level/9/offhand"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/light_level/9/head"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/light_level/9/contents"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/is_glowing"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/has_fire_aspect_items"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/has_riptide_trident"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/has_channeling_trident"
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "#dynamiclights:light_level/9"
+      }
+    },
+    {
+      "condition": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "ts.dl.i.type": 3
+      }
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/water_check/scores/9_turn_off"
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:entity/water_check/scores/9_turn_on"
+    }
+  ]
+}

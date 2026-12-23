@@ -1,9 +1,9 @@
 {
   "//comment": "This predicate returns true if a piston block 2 blocks east is in direct pushing range of the current position",
-  "condition": "minecraft:all_of",
+  "type": "minecraft:all_of",
   "terms": [
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 2,
       "predicate": {
         "block": {
@@ -15,9 +15,9 @@
       }
     },
     {
-      "condition": "minecraft:inverted",
+      "type": "minecraft:inverted",
       "term": {
-        "condition": "minecraft:location_check",
+        "type": "minecraft:location_check",
         "offsetX": 1,
         "predicate": {
           "block": {
