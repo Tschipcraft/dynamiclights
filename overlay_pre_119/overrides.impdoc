@@ -1,8 +1,9 @@
 @targets 24w21a..26.3-snapshot-10
-@changes predicates and advancements
+@changes predicates, advancements and block states
 https://misode.github.io/versions/?id=26.3-snapshot-4&tab=changelog&tags=breaking
  
 - Old loot condition format: type discriminator is `condition`, not `type`
 - `minecraft:reference` is needed to point at another predicate by ID
 - `minecraft:value_check` with `range` instead of `minecraft:int_value_check` with `test`
 - Advancement `player` takes a list of conditions instead of a single predicate
+- Old block state fields: `Name` and `Properties`, never stored as a plain block ID
