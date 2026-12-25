@@ -1,4 +1,5 @@
 - **Added support for Minecraft 26.3.x** 🌲 **and 26.4.x** ❄️
+  - **Added ice crystals to light level 3 items**
   - Migrated predicates and advancements to the new format
   - Switched to the new block state format for falling blocks and block displays
   - Bumped pack format and protocol version
