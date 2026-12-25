@@ -8,7 +8,7 @@ on:
         required: true
         default: '1.0'
       mc_upper:
-        description: 'Upper bound of Minecraft version range (exact version), e.g. "26.3". Leave empty to use the latest version from pack.mcmeta.'
+        description: 'Upper bound of Minecraft version range (exact version), e.g. "26.4". Leave empty to use the latest version from pack.mcmeta.'
         required: false
       mc_lower:
         description: 'Lower bound of Minecraft version range (exact version), e.g. "1.17"'

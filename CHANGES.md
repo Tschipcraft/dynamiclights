@@ -1,11 +1,11 @@
-- **Added support for Minecraft 26.3.x** 🌲
-  - Bumped pack format and protocol version
+- **Added support for Minecraft 26.3.x** 🌲 **and 26.4.x** ❄️
   - Migrated predicates and advancements to the new format
-  - Switched to the new block state format, so falling blocks and block displays keep emitting light
+  - Switched to the new block state format for falling blocks and block displays
+  - Bumped pack format and protocol version
 - Fixed unlit campfire items emitting light level 15
-- Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2
-- Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`
 - Fixed dynamic lights stopping trees from growing in Minecraft 1.20 and above (closes [#90](https://github.com/Tschipcraft/dynamiclights/issues/90))
 - Fixed dynamic lights stopping many plants, pointed dripstone and amethyst buds from growing, and note blocks from playing
-- Removed TNT from the light-emitting entities, so lights no longer flash when it explodes (closes [#93](https://github.com/Tschipcraft/dynamiclights/issues/93))
+- Removed TNT from light-emitting entities (closes [#93](https://github.com/Tschipcraft/dynamiclights/issues/93))
+- Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`
+- Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2
 - Added Russian language support (Thanks @itsrec0very, [#111](https://github.com/Tschipcraft/dynamiclights/pull/111))
