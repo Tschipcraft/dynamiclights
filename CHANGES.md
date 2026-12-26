@@ -2,6 +2,7 @@
   - **Added ice crystals to light level 3 items**
   - Migrated predicates and advancements to the new format
   - Switched to the new block state format for falling blocks and block displays
+  - Adapted to `flowing_water` being merged with `water`
   - Bumped pack format and protocol version
 - Fixed unlit campfire items emitting light level 15
 - Fixed dynamic lights stopping trees from growing in Minecraft 1.20 and above (closes [#90](https://github.com/Tschipcraft/dynamiclights/issues/90))
