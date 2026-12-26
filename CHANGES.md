@@ -6,7 +6,7 @@
   - Bumped pack format and protocol version
 - Fixed unlit campfire items emitting light level 15
 - Fixed dynamic lights stopping trees from growing in Minecraft 1.20 and above (closes [#90](https://github.com/Tschipcraft/dynamiclights/issues/90))
-- Fixed dynamic lights stopping many plants, pointed dripstone and amethyst buds from growing, and note blocks from playing
+- Fixed dynamic lights stopping many plants, pointed dripstone, sulfur spikes, amethyst buds and icicles from growing, and note blocks from playing
 - Removed TNT from light-emitting entities (closes [#93](https://github.com/Tschipcraft/dynamiclights/issues/93))
 - Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`
 - Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2

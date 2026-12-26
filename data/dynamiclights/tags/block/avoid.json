@@ -5,7 +5,7 @@
     "#10, #12, #15, #51: Issues with redstone",
     "MC-265369: Note Block will not play if a Light Block is on top",
     "MC-221750: Light blocks can be replaced by pistons but not other things in the world; following subissues:",
-    "MC-221750/MC-222761: -> budding_amethyst, pointed_dripstone, sugar_cane, cactus, bamboo_sapling, kelp, big_dripleaf, vines with separate IDs, pale_hanging_moss, chorus_flower, #saplings",
+    "MC-221750/MC-222761: -> budding_amethyst, pointed_dripstone and other speleothems, sugar_cane, cactus, bamboo_sapling, kelp, big_dripleaf, vines with separate IDs, pale_hanging_moss, chorus_flower, #saplings",
     "bamboo itself is left out, since every segment counts and lights would rarely fit in bamboo jungles",
     "MC-221750/MC-237221: -> pumpkin and melon stems",
     "MC-221750/MC-307958: -> potent_sulfur"
@@ -30,6 +30,7 @@
     "minecraft:weeping_vines",
     "minecraft:twisting_vines",
     "minecraft:pointed_dripstone",
+    {"id": "#minecraft:speleothems", "required": false},
     "minecraft:pale_hanging_moss",
     "minecraft:chorus_flower",
     {"id": "#minecraft:saplings", "required": false},
