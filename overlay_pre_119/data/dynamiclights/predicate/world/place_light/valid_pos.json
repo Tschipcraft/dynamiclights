@@ -34,13 +34,26 @@
         "condition": "minecraft:any_of",
         "terms": [
           {
-            "condition": "minecraft:location_check",
-            "offsetY": 1,
-            "predicate": {
-              "fluid": {
-                "fluids": "#minecraft:water"
+            "//comment": "Don't cut off water above with a dry light block (#106)",
+            "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": 1,
+                "predicate": {
+                  "fluid": {
+                    "fluids": "#minecraft:water"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:inverted",
+                "term": {
+                  "condition": "minecraft:reference",
+                  "name": "dynamiclights:world/in_water"
+                }
               }
-            }
+            ]
           },
           {
             "condition": "minecraft:location_check",

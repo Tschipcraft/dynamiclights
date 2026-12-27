@@ -1,0 +1,19 @@
+[
+  {
+    "//comment": "This predicate returns true if a light block at the tested position would be dry and cut off water above",
+    "condition": "minecraft:location_check",
+    "offsetY": 1,
+    "predicate": {
+      "fluid": {
+        "fluids": "#minecraft:water"
+      }
+    }
+  },
+  {
+    "condition": "minecraft:inverted",
+    "term": {
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:world/in_water"
+    }
+  }
+]
