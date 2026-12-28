@@ -1,30 +1,12 @@
-[
-  {
-    "//comment": "This predicate returns false if the current position may be affected by a piston in the north direction",
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/north/2"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/north/3"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:world/place_light/piston_deep_search/north/extend"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
+{
+  "//comment": "This predicate returns true if the current position may be affected by a piston in the north direction",
+  "type": "minecraft:any_of",
+  "terms": [
+    "dynamiclights:world/place_light/piston_deep_search/north/2",
+    "dynamiclights:world/place_light/piston_deep_search/north/3",
+    "dynamiclights:world/place_light/piston_deep_search/north/extend",
+    {
+      "type": "minecraft:location_check",
       "offsetZ": -1,
       "offsetY": 1,
       "predicate": {
@@ -32,12 +14,9 @@
           "blocks": "#dynamiclights:extends_piston"
         }
       }
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:location_check",
+    },
+    {
+      "type": "minecraft:location_check",
       "offsetZ": -1,
       "offsetY": -1,
       "predicate": {
@@ -46,5 +25,5 @@
         }
       }
     }
-  }
-]
+  ]
+}

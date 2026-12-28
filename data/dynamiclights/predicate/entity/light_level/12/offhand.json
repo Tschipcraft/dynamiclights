@@ -1,31 +1,30 @@
-[
-  {
-    "//comment": "This predicate returns true, if the item in the offhand should light up",
-    "condition": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-      "equipment": {
-        "offhand": {
-          "items": "#dynamiclights:light_level/12",
-          "count": {
-            "min": 1
+{
+  "//comment": "This predicate returns true, if the item in the offhand should light up",
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "equipment": {
+          "offhand": {
+            "items": "#dynamiclights:light_level/12",
+            "count": {
+              "min": 1
+            }
           }
         }
       }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:any_of",
+        "terms": [
+          "dynamiclights:entity/water_check/offhand/water_immersion_extinguish",
+          "dynamiclights:entity/water_check/offhand/water_immersion_illuminate"
+        ]
+      }
     }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/water_check/offhand/water_immersion_extinguish"
-    }
-  },
-  {
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/water_check/offhand/water_immersion_illuminate"
-    }
-  }
-]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "//comment": "Lets trees grow through light blocks (MC-221750), used since 1.20",
+  "replace": false,
+  "values": [
+    "minecraft:light"
+  ]
+}

@@ -1,10 +1,28 @@
-[
-  {
-    "//comment": "This predicate returns true if the tested entity should emit light level 6",
-    "condition": "minecraft:inverted",
-    "term": {
-      "condition": "minecraft:reference",
-      "name": "dynamiclights:entity/light_level/6"
-    }
-  }
-]
+{
+  "//comment": "This predicate returns true if the tested entity should emit light level 6",
+  "type": "minecraft:any_of",
+  "terms": [
+    "dynamiclights:entity/light_level/6/mainhand",
+    "dynamiclights:entity/light_level/6/offhand",
+    "dynamiclights:entity/light_level/6/head",
+    "dynamiclights:entity/light_level/6/contents",
+    "dynamiclights:entity/has_enchanted_items",
+    "dynamiclights:entity/has_amethyst_trimmed_items",
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "#dynamiclights:light_level/6"
+      }
+    },
+    {
+      "type": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "ts.dl.i.type": 2
+      }
+    },
+    "dynamiclights:entity/water_check/scores/6_turn_off",
+    "dynamiclights:entity/water_check/scores/6_turn_on"
+  ]
+}

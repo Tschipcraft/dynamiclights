@@ -8,5 +8,5 @@ execute if score #temp ts.dl.toggle matches 0 run tag @s remove ts.dl.ignore
 
 scoreboard players reset @s ts.dl.toggle
 scoreboard players enable @a ts.dl.toggle
-advancement revoke @a only dynamiclights:toggle_enable
+
 execute at @s run function dynamiclights:settings

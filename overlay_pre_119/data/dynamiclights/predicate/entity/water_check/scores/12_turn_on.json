@@ -1,0 +1,20 @@
+{
+  "//comment": "This predicate returns true if the entity should emit light level 12 and is inside water",
+  "condition": "minecraft:all_of",
+  "terms": [
+    {
+      "condition": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "ts.dl.i.type": 14
+      }
+    },
+    {
+      "condition": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "ts.dl.in_water": 1
+      }
+    }
+  ]
+}

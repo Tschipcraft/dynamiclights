@@ -2,9 +2,9 @@
   "id": "dynamiclights",
   "pack": {
     "pack_format": 15,
-    "supported_formats": [7,107],
+    "supported_formats": [7,129],
     "min_format": 7,
-    "max_format": 107,
+    "max_format": 129,
     "description": "Tschipcraft's Dynamic Lights \n└ v${version} ● mc${mc_human_version_range}"
   },
   "overlays": {
@@ -32,6 +32,12 @@
         "min_format": 33,
         "max_format": 38,
         "directory": "overlay_disable_trim"
+      },
+      {
+        "formats": [45,118],
+        "min_format": 45,
+        "max_format": 118,
+        "directory": "overlay_pre_119"
       },
       {
         "formats": [45,61],

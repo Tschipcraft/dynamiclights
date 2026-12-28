@@ -1,6 +1,6 @@
 [
   {
-    "//comment": "This predicate returns true, if the tested entity is holding a with riptide enchanted trident while in a thunderstorm and this feature is enabled",
+    "//comment": "This predicate returns true, if the tested entity is holding a with channeling enchanted trident while in a thunderstorm and this feature is enabled",
     "condition": "minecraft:value_check",
     "value": {
       "type": "minecraft:score",

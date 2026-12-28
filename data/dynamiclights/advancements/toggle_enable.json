@@ -18,6 +18,6 @@
     }
   },
   "rewards": {
-    "function": "dynamiclights:settings/toggle_enable_player"
+    "function": "dynamiclights:settings/toggle_enable_player_trigger"
   }
 }

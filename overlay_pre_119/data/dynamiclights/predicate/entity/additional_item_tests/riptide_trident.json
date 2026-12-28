@@ -1,0 +1,92 @@
+{
+  "//comment": "This predicate returns true, if the tested entity is holding a trident enchanted with riptide",
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "weapon.*": {
+            "items": [
+              "minecraft:trident"
+            ],
+            "count": {
+              "min": 1
+            },
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "minecraft:riptide",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "armor.*": {
+            "items": [
+              "minecraft:trident"
+            ],
+            "count": {
+              "min": 1
+            },
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "minecraft:riptide",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "#dynamiclights:single_slot_entities",
+        "slots": {
+          "contents": {
+            "items": [
+              "minecraft:trident"
+            ],
+            "count": {
+              "min": 1
+            },
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "minecraft:riptide",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "condition": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "ts.dl.i.is_ript": 1
+      }
+    }
+  ]
+}

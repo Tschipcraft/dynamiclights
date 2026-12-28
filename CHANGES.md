@@ -1,6 +1,14 @@
-- **Added support for Minecraft 26.2.x** ♨️
-  - Replaced deprecated `type` key with `entity_type` in predicates
+- **Added support for Minecraft 26.3.x** 🌲 **and 26.4.x** ❄️
+  - **Added ice crystals to light level 3 items**
+  - Migrated predicates and advancements to the new format
+  - Switched to the new block state format for falling blocks and block displays
+  - Adapted to `flowing_water` being merged with `water`
   - Bumped pack format and protocol version
-- Fixed broken bubble column creation when holding a light source (closes [#105](https://github.com/Tschipcraft/dynamiclights/issues/105))
-- Fixed possibility to create a suspended water block when holding a light source (closes [#106](https://github.com/Tschipcraft/dynamiclights/issues/106))
-- Fixed glowing potion effect with infinite duration not getting recognized (closes [#98](https://github.com/Tschipcraft/dynamiclights/issues/98))
+- **Removed TNT from light-emitting entities** (closes [#93](https://github.com/Tschipcraft/dynamiclights/issues/93))
+- Fixed light sources not emitting light below the water surface (since v1.9.3)
+- Fixed unlit campfire items emitting light level 15
+- Fixed dynamic lights stopping trees from growing in Minecraft 1.20 and above (closes [#90](https://github.com/Tschipcraft/dynamiclights/issues/90))
+- Fixed dynamic lights stopping many plants, pointed dripstone, sulfur spikes, amethyst buds and icicles from growing, and note blocks from playing
+- Fixed the menu opening and Dynamic Lights getting toggled when their advancements are granted by other means, such as `/advancement grant @s everything`
+- Fixed the `#dynamiclights:is_dry` biome tag failing to load in Minecraft 1.18.2
+- Added Russian language support (Thanks @itsrec0very, [#111](https://github.com/Tschipcraft/dynamiclights/pull/111))

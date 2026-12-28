@@ -8,16 +8,11 @@
     }
   },
   {
-    "//comment": "Don't block off water above (#106)",
+    "//comment": "Don't cut off water above with a dry light block (#106)",
     "condition": "minecraft:inverted",
     "term": {
-      "condition": "minecraft:location_check",
-      "offsetY": 1,
-      "predicate": {
-        "fluid": {
-          "fluids": "#minecraft:water"
-        }
-      }
+      "condition": "minecraft:reference",
+      "name": "dynamiclights:world/place_light/cuts_off_water"
     }
   },
   {
