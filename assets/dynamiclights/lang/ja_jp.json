@@ -1,0 +1,48 @@
+{
+  "dynamiclights.midnightconfig.title": "Dynamic Lights の設定",
+  "dynamiclights.midnightconfig.configure_ingame": "§dℹ 情報:§r§f ワールドごとにこのデータパックを設定するには、",
+  "dynamiclights.midnightconfig.configure_ingame2": "ワールドに参加してコマンド §o/function dynamiclights:settings§r を実行してください。",
+  "dynamiclights.midnightconfig.empty": "",
+  "dynamiclights.midnightconfig.global_settings": "§n§l-=- グローバル設定 -=-",
+  "dynamiclights.midnightconfig.info": "§dℹ 情報:§r§f これらの設定はすべてのワールドに共通で適用されます。",
+  "dynamiclights.midnightconfig.info2": "グローバル設定を反映するには、ワールドに再参加してください。",
+  "dynamiclights.midnightconfig.light": "§l光を放つ対象...",
+  "dynamiclights.midnightconfig.empty2": "",
+  "dynamiclights.midnightconfig.additional_light": "§l追加で光を放つ対象...",
+  "dynamiclights.midnightconfig.empty3": "",
+  "dynamiclights.midnightconfig.other": "§lその他",
+
+  "dynamiclights.midnightconfig.enable": "Dynamic Lights",
+  "dynamiclights.midnightconfig.enable.tooltip": "Dynamic Lights を有効にする\nデフォルト: §aはい§f",
+  "dynamiclights.midnightconfig.enable_on_fire": "燃えているエンティティ",
+  "dynamiclights.midnightconfig.enable_on_fire.tooltip": "デフォルト: §aはい§f",
+  "dynamiclights.midnightconfig.enable_glowing": "発光のステータス効果を持つエンティティ",
+  "dynamiclights.midnightconfig.enable_glowing.tooltip": "デフォルト: §cいいえ§f",
+  "dynamiclights.midnightconfig.enable_ghast": "火の玉を撃とうとしているガスト",
+  "dynamiclights.midnightconfig.enable_ghast.tooltip": "デフォルト: §aはい§f",
+  "dynamiclights.midnightconfig.enable_enchanted_items": "エンチャントされたアイテム",
+  "dynamiclights.midnightconfig.enable_enchanted_items.tooltip": "デフォルト: §aはい§f\n§6⚠ 注意: このオプションを有効にすると、一部のモブトラップのパフォーマンスが低下する場合があります。",
+  "dynamiclights.midnightconfig.enable_amethyst_trimmed": "アメジストで装飾された防具",
+  "dynamiclights.midnightconfig.enable_amethyst_trimmed.tooltip": "デフォルト: §aはい§f\nMinecraft 1.20以降のみ",
+
+  "dynamiclights.midnightconfig.enable_fire_aspect": "火属性のエンチャントが付いたアイテム",
+  "dynamiclights.midnightconfig.enable_fire_aspect.tooltip": "デフォルト: §aはい§f\n§6⚠ 注意: このオプションを有効にすると、一部のモブトラップのパフォーマンスが低下する場合があります。",
+  "dynamiclights.midnightconfig.enable_riptide": "水中にある激流のエンチャントが付いたトライデント",
+  "dynamiclights.midnightconfig.enable_riptide.tooltip": "デフォルト: §aはい§f\n水濡れ判定が有効な場合のみ機能します。",
+  "dynamiclights.midnightconfig.enable_channeling": "雷雨中の召雷のエンチャントが付いたトライデント",
+  "dynamiclights.midnightconfig.enable_channeling.tooltip": "デフォルト: §aはい§f",
+
+  "dynamiclights.midnightconfig.enable_water_sensitive": "水濡れ判定",
+  "dynamiclights.midnightconfig.enable_water_sensitive.tooltip": "デフォルト: §aはい§f\n有効にすると、松明など水に弱いアイテムは水中で消灯します。",
+  "dynamiclights.midnightconfig.enable_sound": " └ 効果音",
+  "dynamiclights.midnightconfig.enable_sound.tooltip": "デフォルト: §aはい§f\n有効にすると、水に弱いアイテムが消灯または点灯したときに効果音が鳴ります。",
+  "dynamiclights.midnightconfig.enable_rain_sensitive": " └ 雨判定",
+  "dynamiclights.midnightconfig.enable_rain_sensitive.tooltip": "デフォルト: §aはい§f\n有効にすると、雨に当たっている状態も水中にいるものとみなされます。\n水濡れ判定が有効な場合のみ効果があります。\nMinecraft 1.19.4以降のみ",
+
+  "dynamiclights.midnightconfig.enum.bool.WORLD": "§bワールドごと",
+  "dynamiclights.midnightconfig.enum.bool.YES": "§a[✔] はい",
+  "dynamiclights.midnightconfig.enum.bool.NO": "§c[❌] いいえ",
+
+  "modmenu.summaryTranslation.dynamiclights": "松明やランタンなど、対応するエンティティやアイテムが光を放ちます!サーバー側のみで動作!",
+  "modmenu.donate": "寄付"
+}
